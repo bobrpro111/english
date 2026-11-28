@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Up - Grammar Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🇬🇧 English Up</h1>
+        <p>Learn English. Have fun. Be smart!</p>
+
+        <button id="theme-toggle" type="button">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+    <main>
+        <section id="menu-screen">
+            <h2>Choose your grammar topic</h2>
+
+            <div class="topics">
+                <button class="topic-card" data-topic="Present Simple">Present Simple</button>
+                <button class="topic-card" data-topic="Present Continuous">Present Continuous</button>
+                <button class="topic-card" data-topic="Past Simple">Past Simple</button>
+                <button class="topic-card" data-topic="Future Simple">Future Simple</button>
+                <button class="topic-card" data-topic="Present Perfect">Present Perfect</button>
+                <button class="topic-card" data-topic="Past Continuous">Past Continuous</button>
+                <button class="topic-card" data-topic="Comparatives">Comparatives</button>
+                <button class="topic-card" data-topic="Have Got / Has Got">Have Got / Has Got</button>
+                <button class="topic-card" data-topic="Conditional Sentences">Conditional Sentences</button>
+            </div>
+        </section>
+
+        <section id="quiz-screen" class="hidden">
+            <div class="quiz-top">
+                <span id="question-number"></span>
+                <span id="timer">05:00</span>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="answers"></div>
+
+            <button id="next-btn" disabled>NEXT QUESTION →</button>
+        </section>
+
+        <section id="result-screen" class="hidden">
+            <h2>🎉 Quiz completed!</h2>
+            <p id="result-text"></p>
+            <button id="retry-btn">TRY AGAIN</button>
+            <button id="back-btn">BACK TO MENU</button>
+        </section>
+    </main>
+
+    <div id="snowflake-counter">❄️ 0 / 50</div>
+    <div id="snowflake">❄️</div>
+
+    <div id="win-popup" class="hidden">
+        <div class="popup-content">
+            <h2>🎉 CONGRATULATIONS!</h2>
+            <p>Well done!</p>
+            <p>Молодець! Ти зібрав усі 50 сніжинок! ❄️</p>
+            <button id="close-popup">AWESOME!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
